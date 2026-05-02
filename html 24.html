@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Селекторы</title>
+
+    <style>
+        /* Селектор по тегу */
+        p {
+            color: blue;
+        }
+
+        /* Селектор по классу */
+        .bold-item {
+            font-weight: bold;
+            color: green;
+        }
+
+        /* Селектор по ID */
+        #main-title {
+            color: red;
+        }
+
+        /* Демонстрация приоритета */
+        h2 {
+            color: purple;
+        }
+
+        .test-class {
+            color: orange;
+        }
+
+        #test-id {
+            color: brown;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Заголовки -->
+    <h1 id="main-title">Главный заголовок</h1>
+    <h2 class="test-class" id="test-id">Проверка приоритета</h2>
+
+    <!-- Абзацы -->
+    <p>Это первый абзац.</p>
+    <p>Это второй абзац.</p>
+
+    <!-- Список -->
+    <ul>
+        <li class="bold-item">Первый пункт</li>
+        <li>Второй пункт</li>
+        <li class="bold-item">Третий пункт</li>
+    </ul>
+
+</body>
+</html>
